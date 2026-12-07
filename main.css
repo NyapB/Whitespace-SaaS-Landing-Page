@@ -1457,3 +1457,124 @@
     max-width: 100%;
   }
 }
+
+/* =========================================
+   EIGHTH MAIN SECTION (Our Sponsors)
+   ========================================= */
+
+/* Mobile First (320px+) */
+.eighth-main {
+  background-color: var(--bg-white);
+  color: var(--text-dark);
+  padding: 5rem 1rem;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 6.25rem;
+}
+
+/* Heading wrapper */
+.eighth-main > div:first-child {
+  position: relative;
+  display: inline-block;
+}
+
+.eighth-main > div:first-child h2 {
+  font-size: 2.25rem; /* 36px on 320px mobile */
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--text-dark);
+  position: relative;
+  z-index: 1;
+}
+
+/* Decorative yellow brush stroke ("Element line.png") */
+.eighth-main > div:first-child img {
+  position: absolute;
+  bottom: -4px;
+  right: 0;
+  width: 65%;
+  height: auto;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Sponsor logos container (stacked vertically on mobile) */
+.eighth-main-logo {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6.25rem;
+}
+
+.eighth-main-logo img {
+  max-height: 55px;
+  width: auto;
+  display: block;
+}
+
+/* Slack icon + text pair */
+.slack-icon-text {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.slack-icon-text img {
+  max-height: 48px;
+}
+
+.slack-icon-text h2 {
+  font-size: 2.125rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--text-dark);
+  margin: 0;
+}
+
+/* Tablet Breakpoint (768px+) */
+@media (min-width: 768px) {
+  .eighth-main {
+    padding: var(--section-padding);
+  }
+
+  .eighth-main > div:first-child h2 {
+    font-size: 3.375rem; /* 54px on tablet */
+  }
+}
+
+/* Desktop Breakpoint (1024px+ / 1440px reference) */
+@media (min-width: 1024px) {
+  .eighth-main {
+    padding: 8.75rem 2rem;
+  }
+
+  .eighth-main > div:first-child h2 {
+    font-size: 4.5rem; /* 72px on 1440px desktop */
+  }
+
+  /* Horizontal row across full container width on desktop */
+  .eighth-main-logo {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 2rem;
+  }
+
+  .eighth-main-logo img {
+    max-height: 68px;
+  }
+
+  .slack-icon-text img {
+    max-height: 58px;
+  }
+
+  .slack-icon-text h2 {
+    font-size: 2.625rem;
+  }
+}
