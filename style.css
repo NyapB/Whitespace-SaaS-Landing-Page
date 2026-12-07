@@ -131,6 +131,10 @@ div {
     max-width: 600px;
   }
 
+  .nineth-main h2 {
+    font-size: 3.375rem;
+  }
+
   .eighth-main > div:first-child h2 {
     font-size: 3.375rem;
   }
@@ -138,10 +142,6 @@ div {
   /* Ninth Main: Apps Integration */
   .nineth-main {
     padding: var(--section-padding);
-  }
-
-  .nineth-main h2 {
-    font-size: 3.375rem;
   }
 
   /* Tenth Main: Testimonials */
@@ -283,6 +283,7 @@ div {
   .slack-icon-text img {
     max-height: 58px;
   }
+
   .nineth-main img {
     max-width: 582px;
   }
@@ -312,14 +313,23 @@ div {
   .slack-icon-text h2 {
     font-size: 2.625rem;
   }
+
   .nineth-main h2,
   .nineth-main p {
     max-width: 100%;
     margin-left: 0;
     margin-right: 0;
   }
-  
+
+  .tenth-main-top h2 {
+    font-size: 4.5rem;
+  }
+
   .eleventh-main-content h2 {
+    font-size: 4.5rem;
+  }
+
+  .nineth-main h2 {
     font-size: 4.5rem;
   }
 
@@ -342,19 +352,11 @@ div {
     text-align: left;
   }
 
-  .nineth-main h2 {
-    font-size: 4.5rem;
-  }
-
   /* Tenth Main: Testimonials */
   .tenth-main {
     padding: 8.75rem 2rem;
     max-width: var(--container-max);
     margin: 0 auto;
-  }
-
-  .tenth-main-top h2 {
-    font-size: 4.5rem;
   }
 
   .tenth-main-bottom {
