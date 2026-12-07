@@ -1644,3 +1644,117 @@
   outline: 3px solid var(--secondary-yellow);
   outline-offset: 3px;
 }
+
+/* =========================================
+   TENTH MAIN SECTION (Testimonials - Mobile-First Base)
+   ========================================= */
+.tenth-main {
+  background-color: var(--bg-white);
+  color: var(--text-dark);
+  padding: 5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3.75rem;
+}
+
+/* Section Heading + Yellow Brush Underline */
+.tenth-main-top > div {
+  position: relative;
+  display: inline-block;
+  text-align: center;
+}
+
+.tenth-main-top h2 {
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--text-dark);
+  position: relative;
+  z-index: 1;
+}
+
+.tenth-main-top img {
+  position: absolute;
+  bottom: -4px;
+  right: 0;
+  width: 65%;
+  height: auto;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Testimonial Card */
+.tenth-main-bottom {
+  background-color: var(--bg-white);
+  border-radius: 10px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.08);
+  padding: 1.25rem;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+/* Top Half: Quote Icon + Review Text + Divider Line */
+.tenth-main-bottom-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid #212529;
+}
+
+.tenth-main-bottom-left img {
+  width: 56px;
+  height: auto;
+  display: block;
+}
+
+.tenth-main-bottom-left p {
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.65;
+  letter-spacing: -0.02em;
+  color: var(--text-dark);
+}
+
+/* Bottom Half: Avatar + Client Name & Role */
+.tenth-main-bottom > div:last-child {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+
+.tenth-main-bottom > div:last-child img {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.tenth-main-bottom > div:last-child h2 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--primary-navy);
+  margin-bottom: 0.25rem;
+}
+
+.tenth-main-bottom > div:last-child p {
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--text-dark);
+}
+
+/* Pagination Dots ("Slider.png") */
+.tenth-main > div:last-child img {
+  width: 60px;
+  height: auto;
+  display: block;
+}
