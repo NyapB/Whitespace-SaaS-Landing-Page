@@ -7,7 +7,7 @@
   --primary-blue: #4f9cf9;
   --secondary-yellow: #ffe492;
   --secondary-sky: #a7cefc;
-  
+
   /* Neutral Colors */
   --text-dark: #212529;
   --text-light: #fff;
@@ -30,4 +30,3 @@ body {
   background-color: var(--bg-white);
   line-height: 1.6;
 }
-
