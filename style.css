@@ -18,15 +18,39 @@
   --section-padding: 100px 32px;
 }
 
-* {
+/* =========================================
+   GLOBAL STATIC LOCK (Prevents Horizontal Dancing)
+   ========================================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
 }
 
+html,
 body {
-  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  color: var(--text-dark);
-  background-color: var(--bg-white);
-  line-height: 1.6;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  position: relative;
 }
+
+/* Force all images and SVGs to stay inside their parent container */
+img,
+svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Prevent flex and grid children from refusing to shrink below content width */
+section,
+header,
+footer,
+main,
+div {
+  min-width: 0;
+}
+
