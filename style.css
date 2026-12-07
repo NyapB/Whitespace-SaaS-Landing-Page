@@ -205,3 +205,188 @@ div {
     padding-top: 0;
   }
 }
+
+/* =========================================
+   DESKTOP RESPONSIVE (1024px+ / 1440px Reference)
+   ========================================= */
+@media (min-width: 1024px) {
+  /* Fourth Main: Customise to your needs (2-Column Grid) */
+  .fourth-main {
+    padding: 8.75rem 2rem;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 5rem;
+  }
+
+  .fourth-main-left img {
+    max-width: 100%;
+  }
+
+  .fourth-main-right {
+    text-align: left;
+    align-items: flex-start;
+  }
+
+  .fourth-main-right h2 {
+    font-size: 4.5rem;
+  }
+
+  .fourth-main-right p {
+    max-width: 100%;
+  }
+
+  /* Sixth Main: Work Everywhere (Centered Desktop Block) */
+  .sixth-main {
+    padding: 8.75rem max(2rem, calc((100% - var(--container-max)) / 2));
+    align-items: center;
+    text-align: center;
+  }
+
+  .sixth-main img {
+    display: block;
+    position: absolute;
+    left: -120px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 480px;
+    max-width: none;
+    height: auto;
+    pointer-events: none;
+    opacity: 0.45;
+    z-index: 0;
+  }
+
+  .sixth-main h2 {
+    font-size: 4.5rem;
+    max-width: 1064px;
+  }
+
+  .sixth-main p {
+    max-width: 1064px;
+  }
+
+  /* Seventh Main: 100% your data (2-Column Grid) */
+  .seventh-main {
+    padding: 8.75rem 2rem;
+    grid-template-columns: 1fr 1.05fr;
+    gap: 5rem;
+  }
+
+  .seventh-main > div:last-child {
+    order: 0;
+  }
+
+  .seventh-main > div:last-child img {
+    max-width: 100%;
+  }
+
+  .seventh-main-left {
+    text-align: left;
+    align-items: flex-start;
+  }
+
+  .seventh-main-left h2 {
+    font-size: 4.5rem;
+  }
+
+  .seventh-main-left p {
+    max-width: 100%;
+  }
+
+  /* Eighth Main: Our Sponsors (Horizontal Logo Row) */
+  .eighth-main {
+    padding: 8.75rem 2rem;
+  }
+
+  .eighth-main > div:first-child h2 {
+    font-size: 4.5rem;
+  }
+
+  .eighth-main-logo {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 2rem;
+  }
+
+  .eighth-main-logo img {
+    max-height: 68px;
+  }
+
+  .slack-icon-text img {
+    max-height: 58px;
+  }
+
+  .slack-icon-text h2 {
+    font-size: 2.625rem;
+  }
+
+  /* Ninth Main: Apps Integration (2-Column Grid) */
+  .nineth-main {
+    padding: 8.75rem max(2rem, calc((100% - var(--container-max)) / 2));
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 5rem;
+    text-align: left;
+  }
+
+  .nineth-main img {
+    max-width: 582px;
+  }
+
+  .nineth-main h2,
+  .nineth-main p {
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .nineth-main h2 {
+    font-size: 4.5rem;
+  }
+
+  /* Tenth Main: Testimonials */
+  .tenth-main {
+    padding: 8.75rem 2rem;
+    max-width: var(--container-max);
+    margin: 0 auto;
+  }
+
+  .tenth-main-top h2 {
+    font-size: 4.5rem;
+  }
+
+  .tenth-main-bottom {
+    padding: 3.75rem 2.5rem;
+  }
+
+  /* Eleventh Main: Final CTA (Centered on Desktop) */
+  .eleventh-main {
+    padding: 8.75rem 2rem 3rem;
+  }
+
+  .eleventh-main-content {
+    max-width: 650px;
+    margin: 0 auto;
+    align-items: center;
+    text-align: center;
+  }
+
+  .eleventh-main-content h2 {
+    font-size: 4.5rem;
+  }
+
+  /* Footer (5-Column Desktop Grid) */
+  .site-footer {
+    padding: 8.75rem max(2rem, calc((100% - var(--container-max)) / 2)) 2rem;
+  }
+
+  .footer-top {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr 1.3fr;
+    gap: 3rem;
+  }
+
+  .footer-brand p,
+  .footer-cta p {
+    max-width: 260px;
+  }
+}
