@@ -567,115 +567,128 @@
   }
 }
 
-/* .fourth-main */
+/* =========================================
+   FOURTH MAIN SECTION (Customise to your needs)
+   ========================================= */
+
+/* Mobile First (320px+) */
 .fourth-main {
   background-color: var(--bg-white);
   color: var(--text-dark);
-  padding: 120px 32px;
+  padding: 5rem 1rem; /* Tighter side padding on 320px mobile to prevent overflow */
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3.75rem;
+  align-items: center;
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+
+.fourth-main-left {
   width: 100%;
   display: flex;
-  align-items: center;
   justify-content: center;
-  gap: 64px;
 }
 
-/* Centers content to match --container-max without needing an extra wrapper div */
-.fourth-main-left,
+.fourth-main-left img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
 .fourth-main-right {
-  max-width: calc((var(--container-max) - 64px) / 2);
-}
-
-/* Left Column: Image Container */
-.fourth-main-left {
-  flex: 1.1;
+  text-align: center;
   display: flex;
-  justify-content: flex-start;
+  flex-direction: column;
+  align-items: center;
 }
 
-/* Right Column: Text, Yellow Brush Stroke & CTA */
-.fourth-main-right {
-  flex: 1;
+.fourth-main-right h2 {
+  font-size: 2.25rem; /* 36px mobile */
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--text-dark);
+  margin-bottom: 1.5rem;
 }
 
 .fourth-main-right p {
-  font-size: 18px;
+  font-size: 1.125rem; /* 18px */
   font-weight: 400;
-  line-height: 1.6;
+  line-height: 1.65;
+  letter-spacing: -0.02em;
   color: var(--text-dark);
-  margin-bottom: 48px;
+  margin-bottom: 3.75rem;
 }
 
 .fourth-main-right button {
   background-color: var(--primary-blue);
   color: var(--text-light);
   font-family: inherit;
-  font-size: 16px;
+  font-size: 1.125rem;
   font-weight: 500;
+  line-height: 1.25;
+  padding: 1.25rem 2.5rem;
   border: none;
-  border-radius: 8px;
-  padding: 20px 36px;
+  border-radius: 6px;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  transition:
-    transform 0.2s ease,
-    opacity 0.2s ease;
+  gap: 0.625rem;
+  transition: background-color 0.2s ease, transform 0.15s ease;
 }
 
 .fourth-main-right button:hover {
-  opacity: 0.92;
-  transform: translateY(-2px);
+  background-color: var(--primary-navy);
 }
 
-/* RESPONSIVE .fourth-main (TABLET & MOBILE) */
-@media (max-width: 1024px) {
+.fourth-main-right button:focus-visible {
+  outline: 3px solid var(--secondary-yellow);
+  outline-offset: 3px;
+}
+
+/* Tablet Breakpoint (768px+) */
+@media (min-width: 768px) {
   .fourth-main {
-    padding: 90px 32px;
-    gap: 40px;
+    padding: var(--section-padding);
+  }
+
+  .fourth-main-left img {
+    max-width: 534px;
   }
 
   .fourth-main-right h2 {
-    font-size: 44px;
+    font-size: 3.375rem; /* 54px tablet */
   }
 
-  .fourth-main-right h2::after {
-    width: 240px;
-    height: 18px;
+  .fourth-main-right p {
+    max-width: 650px;
   }
 }
 
-@media (max-width: 860px) {
+/* Desktop Breakpoint (1024px+ / 1440px reference) */
+@media (min-width: 1024px) {
   .fourth-main {
-    flex-direction: column-reverse; /* Puts text above image on mobile; change to 'column' if you want image first */
-    text-align: center;
-    gap: 48px;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 5rem;
   }
 
-  .fourth-main-left,
-  .fourth-main-right {
+  .fourth-main-left img {
     max-width: 100%;
   }
 
-  .fourth-main-left {
-    justify-content: center;
-  }
-
   .fourth-main-right {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+    text-align: left;
+    align-items: flex-start;
   }
 
   .fourth-main-right h2 {
-    font-size: 36px;
+    font-size: 4.5rem; /* 72px desktop */
   }
 
-  .fourth-main-right h2::after {
-    left: 50%;
-    transform: translateX(-50%);
-    width: 200px;
-    height: 15px;
+  .fourth-main-right p {
+    max-width: 100%;
   }
 }
 
@@ -889,7 +902,7 @@
   transform: translateY(-1px);
 }
 
-/*RESPONSIVE PRICING SECTION (TABLET & MOBILE)*/
+/* RESPONSIVE PRICING SECTION (TABLET & MOBILE) */
 @media (max-width: 1024px) {
   .fifth-main {
     padding: 90px 32px;
@@ -939,7 +952,7 @@
   }
 }
 
-/*CHOOSE YOUR PLAN SECTION (.fifth-main - 3 CARDS)*/
+/* CHOOSE YOUR PLAN SECTION (.fifth-main - 3 CARDS) */
 .fifth-main {
   background-color: var(--bg-white);
   color: var(--text-dark);
@@ -1018,7 +1031,7 @@
 .fifth-main-left:hover,
 .fifth-main-right:hover {
   transform: translateY(-4px);
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 12px 32px rgba(0 0 0 / 6%);
 }
 
 .left-top h4,
@@ -1102,7 +1115,7 @@
   background-color: var(--primary-navy);
   color: var(--text-light);
   padding: 72px 44px; /* Extra vertical height so the center card stands out */
-  box-shadow: 0 16px 40px rgba(4, 56, 115, 0.2);
+  box-shadow: 0 16px 40px rgba(4 56 115 / 20%);
 }
 
 .fifth-main-middle:hover {
