@@ -54,3 +54,154 @@ div {
   min-width: 0;
 }
 
+/* =========================================
+   TABLET RESPONSIVE (768px+)
+   ========================================= */
+@media (min-width: 768px) {
+  /* Fourth Main: Customise to your needs */
+  .fourth-main {
+    padding: var(--section-padding);
+  }
+
+  .fourth-main-left img {
+    max-width: 534px;
+  }
+
+  .fourth-main-right h2 {
+    font-size: 3.375rem;
+  }
+
+  .fourth-main-right p {
+    max-width: 650px;
+  }
+
+  /* Sixth Main: Work Everywhere */
+  .sixth-main {
+    padding: var(--section-padding);
+  }
+
+  .sixth-main h2 {
+    font-size: 3.375rem;
+    max-width: 600px;
+  }
+
+  .sixth-main p {
+    max-width: 650px;
+  }
+
+  /* Seventh Main: 100% your data */
+  .seventh-main {
+    padding: var(--section-padding);
+  }
+
+  .seventh-main > div:last-child img {
+    max-width: 513px;
+  }
+
+  .seventh-main-left h2 {
+    font-size: 3.375rem;
+  }
+
+  .seventh-main-left p {
+    max-width: 650px;
+  }
+
+  /* Eighth Main: Our Sponsors */
+  .eighth-main {
+    padding: var(--section-padding);
+  }
+
+  .eighth-main > div:first-child h2 {
+    font-size: 3.375rem;
+  }
+
+  /* Ninth Main: Apps Integration */
+  .nineth-main {
+    padding: var(--section-padding);
+  }
+
+  .nineth-main img {
+    max-width: 485px;
+  }
+
+  .nineth-main h2,
+  .nineth-main p {
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .nineth-main h2 {
+    font-size: 3.375rem;
+  }
+
+  /* Tenth Main: Testimonials */
+  .tenth-main {
+    padding: var(--section-padding);
+  }
+
+  .tenth-main-top h2 {
+    font-size: 3.375rem;
+  }
+
+  .tenth-main-bottom {
+    padding: 2.5rem;
+    max-width: 680px;
+  }
+
+  .tenth-main-bottom > div:last-child {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  /* Eleventh Main: Final CTA */
+  .eleventh-main {
+    padding: 8.75rem 2rem 3rem;
+  }
+
+  .eleventh-main-content h2 {
+    font-size: 3.375rem;
+    max-width: 600px;
+  }
+
+  .eleventh-main-content p {
+    max-width: 600px;
+  }
+
+  /* Footer */
+  .site-footer {
+    padding: 5rem 2rem 2rem;
+  }
+
+  .footer-top {
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .footer-brand,
+  .footer-column,
+  .footer-cta {
+    align-items: flex-start;
+  }
+
+  .footer-brand p,
+  .footer-cta p {
+    max-width: 480px;
+  }
+
+  .footer-bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+
+  .footer-legal {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 2.5rem;
+  }
+
+  .footer-socials {
+    padding-top: 0;
+  }
+}
