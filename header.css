@@ -44,7 +44,9 @@
   height: 2px;
   background-color: var(--text-light);
   border-radius: 2px;
-  transition: transform 0.25s ease, opacity 0.25s ease;
+  transition:
+    transform 0.25s ease,
+    opacity 0.25s ease;
 }
 
 /* Hide links and buttons by default on mobile */
