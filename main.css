@@ -107,6 +107,25 @@
     opacity 0.2s ease;
 }
 
+.fourth-main-right button {
+  background-color: var(--primary-blue);
+  color: var(--text-light);
+  font-family: inherit;
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.25;
+  padding: 1.25rem 2.5rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  transition:
+    background-color 0.2s ease,
+    transform 0.15s ease;
+}
+
 .first-main-left button:hover {
   opacity: 0.92;
   transform: translateY(-2px);
@@ -250,6 +269,18 @@
   transform: translateY(-2px);
 }
 
+/* Yellow underline brush stroke positioned under "Your Plan" */
+.fifth-main-top > img {
+  position: absolute;
+  top: 48px;
+  left: 50%;
+  transform: translateX(-15%);
+  width: 280px;
+  height: auto;
+  z-index: -1;
+  pointer-events: none;
+}
+
 /* Right image column */
 .second-main-top > div > div:last-child {
   flex: 1.1;
@@ -390,6 +421,13 @@
     border-radius: 4px;
   }
 
+  .fourth-main-left img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+
   .second-main-top > div > div:last-child {
     justify-content: center;
   }
@@ -445,12 +483,32 @@
   pointer-events: none;
 }
 
+.fourth-main-right p {
+  font-size: 1.125rem; /* 18px */
+  font-weight: 400;
+  line-height: 1.65;
+  letter-spacing: -0.02em;
+  color: var(--text-dark);
+  margin-bottom: 3.75rem;
+}
+
+.fifth-main-top p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--text-dark);
+}
+
 .third-main > .third-main-right:first-child p {
   font-size: 18px;
   font-weight: 400;
   line-height: 1.6;
   color: rgba(255 255 255 / 90%);
   margin-bottom: 48px;
+}
+
+.fourth-main-right button:focus-visible {
+  outline: 3px solid var(--secondary-yellow);
+  outline-offset: 3px;
 }
 
 .third-main > .third-main-right:first-child button {
@@ -469,6 +527,10 @@
   transition:
     transform 0.2s ease,
     opacity 0.2s ease;
+}
+
+.fourth-main-right button:hover {
+  background-color: var(--primary-navy);
 }
 
 .third-main > .third-main-right:first-child button:hover {
@@ -541,16 +603,6 @@
     pointer-events: none;
   }
 
-  .third-main > .third-main-right:first-child h2 {
-    font-size: 36px;
-  }
-
-  .third-main > .third-main-right:first-child h2::after {
-    width: 180px;
-    height: 15px;
-    right: -4px;
-  }
-
   .fourth-main-right h2 {
     font-size: 56px;
     font-weight: 700;
@@ -560,6 +612,33 @@
     position: relative;
     display: inline-block;
     z-index: 1;
+  }
+
+  .fourth-main-right h2 {
+    font-size: 2.25rem; /* 36px mobile */
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: var(--text-dark);
+    margin-bottom: 1.5rem;
+  }
+
+  .fifth-main-top h2 {
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    margin-bottom: 24px;
+  }
+
+  .third-main > .third-main-right:first-child h2 {
+    font-size: 36px;
+  }
+
+  .third-main > .third-main-right:first-child h2::after {
+    width: 180px;
+    height: 15px;
+    right: -4px;
   }
 
   .third-main > .third-main-right:last-child {
@@ -590,62 +669,11 @@
   justify-content: center;
 }
 
-.fourth-main-left img {
-  width: 100%;
-  max-width: 100%;
-  height: auto;
-  display: block;
-}
-
 .fourth-main-right {
   text-align: center;
   display: flex;
   flex-direction: column;
   align-items: center;
-}
-
-.fourth-main-right h2 {
-  font-size: 2.25rem; /* 36px mobile */
-  font-weight: 700;
-  line-height: 1.2;
-  letter-spacing: -0.02em;
-  color: var(--text-dark);
-  margin-bottom: 1.5rem;
-}
-
-.fourth-main-right p {
-  font-size: 1.125rem; /* 18px */
-  font-weight: 400;
-  line-height: 1.65;
-  letter-spacing: -0.02em;
-  color: var(--text-dark);
-  margin-bottom: 3.75rem;
-}
-
-.fourth-main-right button {
-  background-color: var(--primary-blue);
-  color: var(--text-light);
-  font-family: inherit;
-  font-size: 1.125rem;
-  font-weight: 500;
-  line-height: 1.25;
-  padding: 1.25rem 2.5rem;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.625rem;
-  transition: background-color 0.2s ease, transform 0.15s ease;
-}
-
-.fourth-main-right button:hover {
-  background-color: var(--primary-navy);
-}
-
-.fourth-main-right button:focus-visible {
-  outline: 3px solid var(--secondary-yellow);
-  outline-offset: 3px;
 }
 
 /* Tablet Breakpoint (768px+) */
@@ -709,32 +737,6 @@
   z-index: 1;
 }
 
-/* Yellow underline brush stroke positioned under "Your Plan" */
-.fifth-main-top > img {
-  position: absolute;
-  top: 48px;
-  left: 50%;
-  transform: translateX(-15%);
-  width: 280px;
-  height: auto;
-  z-index: -1;
-  pointer-events: none;
-}
-
-.fifth-main-top h2 {
-  font-size: 56px;
-  font-weight: 700;
-  line-height: 1.15;
-  letter-spacing: -0.02em;
-  margin-bottom: 24px;
-}
-
-.fifth-main-top p {
-  font-size: 18px;
-  line-height: 1.6;
-  color: var(--text-dark);
-}
-
 /* PRICING CARDS CONTAINER */
 .fifth-main-bottom {
   max-width: var(--container-max);
@@ -769,7 +771,7 @@
 
 .fifth-main-left:hover {
   transform: translateY(-4px);
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 12px 32px rgba(0 0 0 / 6%);
 }
 
 .left-top h4 {
