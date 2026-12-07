@@ -1,8 +1,10 @@
-/* NAVBAR SECTION */
+/* =========================================
+   NAVBAR (Mobile-First: Logo + Toggle Only)
+   ========================================= */
 .navbar {
   background-color: var(--primary-navy);
   color: var(--text-light);
-  padding: 16px 32px;
+  padding: 1rem;
   width: 100%;
 }
 
@@ -10,141 +12,158 @@
   max-width: var(--container-max);
   margin: 0 auto;
   display: flex;
-  align-items: center;
+  flex-wrap: wrap;
   justify-content: space-between;
-  gap: 24px;
-}
-
-/* Logo link */
-.nav-container > a {
-  display: flex;
   align-items: center;
-  text-decoration: none;
-  cursor: pointer;
 }
 
-.nav-container > a img {
-  width: 140px; /* Overrides width="100px" to match design scale */
+.nav-logo img {
+  width: 134px;
   height: auto;
   display: block;
 }
 
-/* Right side wrapper (Links + Buttons) */
-.nav-right {
-  display: flex;
-  align-items: center;
-  gap: 60px;
+/* Hide checkbox */
+.nav-toggle {
+  display: none;
 }
 
-/* Navigation links */
+/* 3-bar hamburger icon */
+.nav-hamburger {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 28px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.nav-hamburger span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: var(--text-light);
+  border-radius: 2px;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+/* Hide links and buttons by default on mobile */
+.nav-right {
+  display: none;
+  width: 100%;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding-top: 1.5rem;
+  margin-top: 1rem;
+  border-top: 1px solid #2e4e73;
+}
+
+/* Reveal menu when hamburger is tapped */
+.nav-toggle:checked ~ .nav-right {
+  display: flex;
+}
+
+/* Animate hamburger to X when open */
+.nav-toggle:checked + .nav-hamburger span:nth-child(1) {
+  transform: translateY(9px) rotate(45deg);
+}
+
+.nav-toggle:checked + .nav-hamburger span:nth-child(2) {
+  opacity: 0;
+}
+
+.nav-toggle:checked + .nav-hamburger span:nth-child(3) {
+  transform: translateY(-9px) rotate(-45deg);
+}
+
 .nav-right nav {
   display: flex;
-  align-items: center;
-  gap: 32px;
+  flex-direction: column;
+  gap: 1.25rem;
 }
 
 .nav-right nav a {
   color: var(--text-light);
   text-decoration: none;
-  font-size: 16px;
+  font-size: 1.125rem;
   font-weight: 500;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  transition: color 0.2s ease;
-}
-
-/* Pure CSS dropdown chevron next to nav links */
-.nav-right nav a::after {
-  content: "";
-  display: inline-block;
-  width: 6px;
-  height: 6px;
-  border-right: 1.5px solid currentcolor;
-  border-bottom: 1.5px solid currentcolor;
-  transform: rotate(45deg);
-  margin-top: -3px;
 }
 
 .nav-right nav a:hover {
   color: var(--secondary-yellow);
 }
 
-/* Button group wrapper */
-.nav-right > div {
+.nav-actions {
   display: flex;
-  align-items: center;
-  gap: 20px;
-  position: relative;
+  flex-direction: column;
+  gap: 1rem;
 }
 
-/* Shared button styling */
-.nav-right > div button {
-  font-family: inherit;
-  font-size: 16px;
-  font-weight: 500;
-  border: none;
-  border-radius: 8px;
-  padding: 16px 24px;
-  cursor: pointer;
-  transition: transform 0.2s ease, opacity 0.2s ease;
-}
-
-.nav-right > div button:hover {
-  opacity: 0.92;
-  transform: translateY(-1px);
-}
-
-/* First button ("Login" / "Logo") - Yellow */
-.nav-right > div button:first-of-type {
+.btn-login {
   background-color: var(--secondary-yellow);
   color: var(--primary-navy);
-  padding: 16px 36px;
+  font-family: inherit;
+  font-size: 1.125rem;
+  font-weight: 500;
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
 }
 
-/* Second button ("Try Whitespace free") - Sky Blue */
-.nav-right > div button:last-of-type {
+.btn-trial {
   background-color: var(--primary-blue);
   color: var(--text-light);
-  padding-right: 46px; /* Extra space on right for the arrow icon */
+  font-family: inherit;
+  font-size: 1.125rem;
+  font-weight: 500;
+  padding: 1rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.625rem;
 }
 
-/* Arrow icon positioned neatly inside the right side of the blue button */
-.nav-right > div img {
-  width: 14px;
-  height: auto;
-  position: absolute;
-  right: 20px;
-  pointer-events: none; /* Lets clicks pass through to the button */
+/* Tablet (768px+) */
+@media (min-width: 768px) {
+  .navbar {
+    padding: 1rem 2rem;
+  }
+
+  .nav-logo img {
+    width: 191px;
+  }
 }
 
-/* RESPONSIVE NAVBAR (TABLET & MOBILE) */
-@media (max-width: 1024px) {
+/* Desktop (1024px+ / 1440px Reference) */
+@media (min-width: 1024px) {
+  .nav-hamburger {
+    display: none;
+  }
+
   .nav-right {
-    gap: 24px;
+    display: flex;
+    width: auto;
+    flex-direction: row;
+    align-items: center;
+    gap: 3.75rem;
+    padding-top: 0;
+    margin-top: 0;
+    border-top: none;
   }
 
   .nav-right nav {
-    gap: 18px;
-  }
-}
-
-@media (max-width: 860px) {
-  .nav-container {
-    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: center;
+    gap: 2rem;
   }
 
-  .nav-right {
-    width: 100%;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 20px;
-    padding-top: 16px;
-  }
-
-  .nav-right nav {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 14px;
+  .nav-actions {
+    flex-direction: row;
+    align-items: center;
+    gap: 1.5rem;
   }
 }
