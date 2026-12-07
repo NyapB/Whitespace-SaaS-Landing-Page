@@ -10,8 +10,8 @@
   
   /* Neutral Colors */
   --text-dark: #212529;
-  --text-light: #ffffff;
-  --bg-white: #ffffff;
+  --text-light: #fff;
+  --bg-white: #fff;
 
   /* Spacing & Layout */
   --container-max: 1480px;
@@ -25,10 +25,9 @@
 }
 
 body {
-  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   color: var(--text-dark);
   background-color: var(--bg-white);
   line-height: 1.6;
 }
-
 
